@@ -1,0 +1,10 @@
+C:\Users\Mahmoud\source\repos\PizzaApplication\bin\Debug\PizzaApplication.exe.config
+C:\Users\Mahmoud\source\repos\PizzaApplication\bin\Debug\PizzaApplication.exe
+C:\Users\Mahmoud\source\repos\PizzaApplication\bin\Debug\PizzaApplication.pdb
+C:\Users\Mahmoud\source\repos\PizzaApplication\obj\Debug\PizzaApplication.csproj.AssemblyReference.cache
+C:\Users\Mahmoud\source\repos\PizzaApplication\obj\Debug\PizzaApplication.Form1.resources
+C:\Users\Mahmoud\source\repos\PizzaApplication\obj\Debug\PizzaApplication.Properties.Resources.resources
+C:\Users\Mahmoud\source\repos\PizzaApplication\obj\Debug\PizzaApplication.csproj.GenerateResource.cache
+C:\Users\Mahmoud\source\repos\PizzaApplication\obj\Debug\PizzaApplication.csproj.CoreCompileInputs.cache
+C:\Users\Mahmoud\source\repos\PizzaApplication\obj\Debug\PizzaApplication.exe
+C:\Users\Mahmoud\source\repos\PizzaApplication\obj\Debug\PizzaApplication.pdb
